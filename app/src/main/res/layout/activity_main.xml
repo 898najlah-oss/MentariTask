@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Kartu Hero & Identitas Mahasiswa -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero_card"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="UNIVERSITAS PAMULANG"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:textColor="#B45309" />
+
+            <TextView
+                android:id="@+id/tvAppName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MentariTask"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:layout_marginTop="2dp" />
+
+            <TextView
+                android:id="@+id/tvMahasiswaInfo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mahasiswa UNPAM • Ketuk 'Identitas Mahasiswa' untuk melengkapi"
+                android:textSize="13sp"
+                android:textColor="#475569"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <!-- Kartu Rekap Mingguan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_rekap_card"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="RINGKASAN PEKAN INI"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06"
+                android:textColor="#1D4ED8" />
+
+            <TextView
+                android:id="@+id/tvRekapSingkat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rekap Minggu Ini: Selesai 0 | Belum Selesai 0"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Menu Utama"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#1E293B"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIdentitas"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Identitas Mahasiswa"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#1E3A8A"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMataKuliah"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Kelola Mata Kuliah"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#D97706"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTugas"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Pencatatan &amp; Daftar Tugas"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#0F766E"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_marginBottom="10dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRekap"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Rekap Tugas Mingguan"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#334155"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+    </LinearLayout>
+</ScrollView>
